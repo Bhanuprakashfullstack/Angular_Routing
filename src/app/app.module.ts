@@ -7,6 +7,8 @@ import { HomeComponent } from './home/home.component';
 import { AboutusComponent } from './aboutus/aboutus.component';
 import { LoginComponent } from './login/login.component';
 import { NotfoundComponent } from './notfound/notfound.component';
+import { OrdersComponent } from './orders/orders.component';
+import { OrdersDetailsComponent } from './orders-details/orders-details.component';
 
 
 
@@ -28,6 +30,14 @@ const routes: Routes = [
 {
   path: 'aboutus',      //localhost:4200/aboutus
   component: AboutusComponent,
+},
+{
+  path:'orders',         //localhost:4200/orders
+  component:OrdersComponent,
+},
+{
+  path:'orders-details/:orderID',         //localhost:4200/ordersdetails
+  component:OrdersDetailsComponent,
 },
 {
   path:'login',         //localhost:4200/login
@@ -54,7 +64,9 @@ const routes: Routes = [
     HomeComponent,
     AboutusComponent,
     LoginComponent,
-    NotfoundComponent
+    NotfoundComponent,
+    OrdersComponent,
+    OrdersDetailsComponent
   ],
   imports: [
     BrowserModule,RouterModule.forRoot(routes)     // step 2: Register the routes
